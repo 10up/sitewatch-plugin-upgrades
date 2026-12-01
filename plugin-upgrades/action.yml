@@ -37,6 +37,10 @@ inputs:
     description: 'PHP version for setup-php'
     required: false
     default: '8.2'
+  composer_version:
+    description: 'Composer version for setup-php'
+    required: false
+    default: 'stable'
   revert_composer_lock_auth:
     description: 'Revert composer.lock from https back to git URLs before pushing (for consumers using Setup Composer Auth for GitLab)'
     required: false
@@ -49,7 +53,7 @@ runs:
       uses: shivammathur/setup-php@v2
       with:
         php-version: ${{ inputs.php_version }}
-        tools: composer
+        tools: composer:${{ inputs.composer_version }}
 
     - name: Configure Composer GitHub token
       if: inputs.composer_github_token != ''

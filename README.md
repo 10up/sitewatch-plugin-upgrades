@@ -53,6 +53,7 @@ Push and PR creation use the default `GITHUB_TOKEN`; no extra secrets are requir
 | `composer_github_token` | GitHub token for Composer (sets `github-oauth.github.com`). Easiest way to allow private GitHub packages. | `''` |
 | `composer_auth` | Full [Composer auth JSON](https://getcomposer.org/doc/03-cli.md#composer-auth) for other hosts (e.g. GitLab). Use when you need more than GitHub. | `''` |
 | `php_version` | PHP version for the runner | `8.2` |
+| `composer_version` | Composer version for the runner, e.g. `2.10.3` | `stable` |
 
 ## Plugin Upgrades — Composer auth for private packages
 
